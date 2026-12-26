@@ -1,0 +1,32 @@
+# Build outputs
+build*/
+dist/
+out/
+
+# Binaries and compiler artifacts
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+*.exp
+*.ilk
+*.idb
+*.zip
+
+# Visual Studio / CMake local files
+.vs/
+CMakeUserPresets.json
+*.user
+*.suo
+
+# OS metadata
+Thumbs.db
+.DS_Store
+
+# ImGui runtime state
+imgui.ini
+
+# Unpublished older release notes (local archive)
+RELEASE_NOTES_v1.0.md
+RELEASE_NOTES_v1.0.1.md
